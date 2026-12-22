@@ -42,6 +42,14 @@
       "position": 0
     },
     {
+      "gameID": 446,
+      "prefabName": "data/prefabs/ico_rongsunho",
+      "position": 1,
+      "type": 3,
+      "isEnable": true,
+      "typeGame": 2
+    },
+    {
       "gameID": 411,
       "prefabName": "data/prefabs/ico_sicbo",
       "isEnable": true,
@@ -84,10 +92,10 @@
     {
       "gameID": 327,
       "prefabName": "data/prefabs/ico_c5-taixiujackpot",
-      "isEnable": true,
+      "position": 0,
       "type": 1,
-      "typeGame": 1,
-      "position": 0
+      "isEnable": true,
+      "typeGame": 1
     },
     {
       "gameID": 320,
@@ -333,6 +341,14 @@
       "type": 2,
       "typeGame": 4,
       "position": 4
+    },
+    {
+      "gameID": 0,
+      "prefabName": "data/prefabs/ico_blackjack",
+      "position": 4,
+      "type": 2,
+      "isEnable": true,
+      "typeGame": 4
     },
     {
       "gameID": 303,
