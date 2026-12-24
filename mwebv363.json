@@ -42,6 +42,14 @@
       "position": 0
     },
     {
+      "gameID": 446,
+      "prefabName": "data/prefabs/ico_rongsunho",
+      "position": 1,
+      "type": 3,
+      "isEnable": true,
+      "typeGame": 2
+    },
+    {
       "gameID": 411,
       "prefabName": "data/prefabs/ico_sicbo",
       "isEnable": true,
