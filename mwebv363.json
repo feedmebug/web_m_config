@@ -377,7 +377,7 @@
     {
       "gameID": 252,
       "prefabName": "data/prefabs/ico_sexy-live",
-      "isEnable": true,
+      "isEnable": false,
       "type": 1,
       "typeGame": 1,
       "position": 4
